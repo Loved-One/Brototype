@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Message for My Friends</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Define the custom font and background properties */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Playfair+Display:wght@700&display=swap');
+        
+        body {
+            /* IMPORTANT: Replace the URL below with your desired Ghibli GIF link (e.g., from Giphy).
+               This example uses a beautiful animated landscape from 'Spirited Away'.
+            */
+            background-image: url('https://imgur.com/gallery/ghibli-park-ctkMv5L#14pk6Ng');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed; /* Keeps the GIF fixed as you scroll (if the letter were longer) */
+            font-family: 'Inter', sans-serif;
+            background-color: rgb(11, 226, 130);
+        }
+
+        /* Enforce minimum height and use flexbox for centering */
+        .flex-center {
+            min-height: 100vh;
+        }
+
+        .letter-content {
+            font-family: 'Playfair Display', serif; /* A more elegant font for the main letter */
+        }
+    </style>
+</head>
+<body class="flex flex-col items-center justify-center flex-center p-4">
+
+    <!-- Letter Container: Centered using the parent's flexbox -->
+    <div class="
+        bg-white/90 
+        p-8 md:p-12 
+        max-w-xl lg:max-w-2xl 
+        w-full 
+        rounded-2xl 
+        shadow-2xl 
+        border-4 
+        border-lime-500/50 
+        hover:shadow-lime-300 
+        transition duration-500
+        backdrop-blur-sm
+        text-gray-800
+    ">
+        <header class="text-center mb-6 border-b pb-4 border-lime-200">
+            <h1 class="text-4xl sm:text-5xl font-extrabold text-lime-700 letter-content">
+                To My Brototype
+            </h1>
+            <p class="text-sm mt-2 text-gray-500">
+                (Sent from the top of my tip, cuz you are the bottom)
+            </p>
+        </header>
+        
+        <main class="text-lg space-y-6 text-justify letter-content">
+            <!-- First Paragraph: Heartfelt opening -->
+            <p>
+                Hello Brototype, I am here to appreciate your patience towards me. Thank you for geniuenly existing in my life and making my shitass days be better.
+
+            <!-- Second Paragraph: Appreciation -->
+            <p>
+                i know that it is hard having a manchild roommate who fucks around playing freefire and does nothing. I truly relate with that, but worry not cuz you will not be in your room after 5th October. I am going to come to you everyday and give you backsho- I mean I will give you lot of hugs and kisses :33
+            </p>
+
+            <!-- Third Paragraph: Future plans/wish -->
+            <p>
+                I also know that you are having a hard time, but this shi all for character development ra. After I get there, I will be givinng you lots of love and companionship to replace the dread and emptyness. 
+            </p>
+        </main>
+
+        <footer class="mt-8 pt-4 border-t border-lime-200 text-right">
+            <p class="text-xl font-semibold text-lime-700">
+                With love
+            </p>
+            <p class="text-lg italic mt-1 text-gray-600">
+                Your partner in crime
+            </p>
+        </footer>
+    </div>
+
+</body>
+</html>
